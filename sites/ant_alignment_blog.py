@@ -11,7 +11,7 @@ from feedkit import Post, Site, clean
 
 class AntAlignmentBlog(Site):
     slug = "ant-alignment-blog"
-    title = "Alignment Science Blog (Anthropic)"
+    title = "Alignment Science Blog"
     home = "https://alignment.anthropic.com/"
     subtitle = "Unofficial feed generated from alignment.anthropic.com. Not affiliated with Anthropic."
     icon = "https://www.anthropic.com/favicon.ico"

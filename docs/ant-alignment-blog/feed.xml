@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Alignment Science Blog (Anthropic)</title>
+  <title>Alignment Science Blog</title>
   <subtitle>Unofficial feed generated from alignment.anthropic.com. Not affiliated with Anthropic.</subtitle>
   <id>https://alignment.anthropic.com/</id>
   <link href="https://alignment.anthropic.com/" rel="alternate" type="text/html" />

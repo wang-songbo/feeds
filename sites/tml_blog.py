@@ -11,7 +11,7 @@ from feedkit import Post, Site, clean, parse_date
 
 class TmlBlog(Site):
     slug = "tml-blog"
-    title = "Thinking Machines Lab – Connectionism"
+    title = "Connectionism - Thinking Machines Lab"
     home = "https://thinkingmachines.ai/blog/"
     subtitle = "Unofficial feed generated from thinkingmachines.ai/blog. Not affiliated with Thinking Machines Lab."
     icon = "https://thinkingmachines.ai/favicon.ico"

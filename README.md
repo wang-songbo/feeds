@@ -4,8 +4,8 @@
 
 | 订阅源 | 地址 | 来源 |
 |---|---|---|
-| Thinking Machines Lab – Connectionism | `https://wang-songbo.github.io/feeds/tml-blog/feed.xml` | https://thinkingmachines.ai/blog/ |
-| Alignment Science Blog (Anthropic) | `https://wang-songbo.github.io/feeds/ant-alignment-blog/feed.xml` | https://alignment.anthropic.com/ |
+| Connectionism - Thinking Machines Lab | `https://wang-songbo.github.io/feeds/tml-blog/feed.xml` | https://thinkingmachines.ai/blog/ |
+| Alignment Science Blog | `https://wang-songbo.github.io/feeds/ant-alignment-blog/feed.xml` | https://alignment.anthropic.com/ |
 
 ## 结构
 
