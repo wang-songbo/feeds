@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Thinking Machines Lab – Connectionism</title>
+    <link>https://thinkingmachines.ai/blog/</link>
+    <description>Unofficial RSS feed for the Thinking Machines Lab blog</description>
+    <language>en</language>
+    <item>
+      <title>End‑to‑End 4‑Bit Training</title>
+      <link>https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Jack Cook in collaboration with others at Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/end-to-end-4-bit-training/images/cover-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Training large language models involves calculating and storing a lot of numbers. Using fewer bits for each value reduces memory usage and allows GPUs to perform calculations faster. However, there is a tradeoff: fewer bits also mean fewer representable numbers, leading to more aggressive rounding. Lower-precision representations ultimately hurt accuracy by adding error to the calculations.
+For example, suppose we want to store the number 3.2, but the nearest values our numerical format can represent are 3 and 4. Rounding to 3 introduces a quantization error of −0.2-0.2−0.2, the difference between the actual value and the one that can be represented in the quantized format. A single error like this may seem small, but these errors accumulate over training as rounding happens repeatedly across layers and optimization steps, which can impair the learning process.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/end-to-end-4-bit-training/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Safe Path to Open Weights</title>
+      <link>https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/images/social.a81aeede057c.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Strategic openness can strengthen AI safety and support broader access as defenses and safety science mature.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Future Worth Building Is Human</title>
+      <link>https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/the-future-worth-building-is-human/cover-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;AI built for autonomy crowds people out, making us passive observers of what’s coming. We’re building toward a different future.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/the-future-worth-building-is-human/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Interaction Models: A Scalable Approach to Human-AI Collaboration</title>
+      <link>https://thinkingmachines.ai/blog/interaction-models/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/interaction-models/</guid>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/interaction-models/thumbnails/HERO_THUMB.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Interaction models move beyond turn-based AI interfaces by handling multimodal, real-time collaboration natively across audio, video, and text.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/interaction-models/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On-Policy Distillation</title>
+      <link>https://thinkingmachines.ai/blog/on-policy-distillation/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/on-policy-distillation/</guid>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+      <dc:creator>Kevin Lu in collaboration with others at Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/on-policy-distillation/images/distillation-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;On-policy, dense supervision is a useful tool for distillation&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/on-policy-distillation/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LoRA Without Regret</title>
+      <link>https://thinkingmachines.ai/blog/lora/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/lora/</guid>
+      <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
+      <dc:creator>John Schulman in collaboration with others at Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/lora/images/cover-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;How LoRA matches full training performance more broadly than expected.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/lora/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Modular Manifolds</title>
+      <link>https://thinkingmachines.ai/blog/modular-manifolds/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/modular-manifolds/</guid>
+      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
+      <dc:creator>Jeremy Bernstein</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/modular-manifolds/images/mm-cover-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;A geometric framework for co-designing neural net optimizers with manifold constraints.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/modular-manifolds/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Defeating Nondeterminism in LLM Inference</title>
+      <link>https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</guid>
+      <pubDate>Wed, 10 Sep 2025 07:01:00 +0000</pubDate>
+      <dc:creator>Horace He in collaboration with others at Thinking Machines</dc:creator>
+      <description>&lt;p&gt;&lt;img src=&quot;https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/images/cover-social.png&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;Reproducibility is a bedrock of scientific progress. However, it’s remarkably difficult to get reproducible results out of large language models.
+For example, you might observe that asking ChatGPT the same question multiple times provides different results. This by itself is not surprising, since getting a result from a language model involves “sampling”, a process that converts the language model’s output into a probability distribution and probabilistically selects a token.
+What might be more surprising is that even when we adjust the temperature down to 0This means that the LLM always chooses the highest probability token, which is called greedy sampling. (thus making the sampling theoretically deterministic), LLM APIs are still not deterministic in practice (see past discussions here, here, or here). Even when running inference on your own hardware with an OSS inference library like vLLM or SGLang, sampling still isn’t deterministic (see here or here).&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/&quot;&gt;阅读全文 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

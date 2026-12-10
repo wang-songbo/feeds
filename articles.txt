@@ -1,0 +1,8 @@
+1 https://thinkingmachines.ai/blog/end-to-end-4-bit-training/
+2 https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/
+3 https://thinkingmachines.ai/blog/the-future-worth-building-is-human/
+4 https://thinkingmachines.ai/blog/interaction-models/
+5 https://thinkingmachines.ai/blog/on-policy-distillation/
+6 https://thinkingmachines.ai/blog/lora/
+7 https://thinkingmachines.ai/blog/modular-manifolds/
+8 https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
