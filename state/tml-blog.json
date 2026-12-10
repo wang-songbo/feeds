@@ -1,0 +1,138 @@
+{
+ "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "Strategic openness can strengthen AI safety and support broader access as defenses and safety science mature.",
+   "image": "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/images/social.a81aeede057c.png",
+   "published": "2026-07-31T00:00:00+00:00"
+  },
+  "published": "2026-07-31T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "A Safe Path to Open Weights"
+  }
+ },
+ "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "Reproducibility is a bedrock of scientific progress. However, it’s remarkably difficult to get reproducible results out of large language models. For example, you might observe that asking ChatGPT the same question multiple times provides different results. This by itself is not surprising, since getting a result from a language model involves “sampling”, a process that converts the language model’s output into a probability distribution and probabilistically selects a token. What might be more surprising is that even when we adjust the temperature down to 0This means that the LLM always chooses the highest probability token, which is called greedy sampling. (thus making the sampling theoretically deterministic), LLM APIs are still not deterministic in practice (see past discussions here, here, or here). Even when running inference on your own hardware with an OSS inference library like vLLM or SGLang, sampling still isn’t deterministic (see here or here).",
+   "image": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/images/cover-social.png",
+   "published": "2025-09-10T07:01:00+00:00"
+  },
+  "published": "2025-09-10T07:01:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "Defeating Nondeterminism in LLM Inference"
+  }
+ },
+ "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "Training large language models involves calculating and storing a lot of numbers. Using fewer bits for each value reduces memory usage and allows GPUs to perform calculations faster. However, there is a tradeoff: fewer bits also mean fewer representable numbers, leading to more aggressive rounding. Lower-precision representations ultimately hurt accuracy by adding error to the calculations. For example, suppose we want to store the number 3.2, but the nearest values our numerical format can represent are 3 and 4. Rounding to 3 introduces a quantization error of −0.2-0.2−0.2, the difference between the actual value and the one that can be represented in the quantized format. A single error like this may seem small, but these errors accumulate over training as rounding happens repeatedly across layers and optimization steps, which can impair the learning process.",
+   "image": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/images/cover-social.png",
+   "published": "2026-11-13T00:00:00+00:00"
+  },
+  "published": "2026-11-13T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "End‑to‑End 4‑Bit Training"
+  }
+ },
+ "https://thinkingmachines.ai/blog/interaction-models/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "Interaction models move beyond turn-based AI interfaces by handling multimodal, real-time collaboration natively across audio, video, and text.",
+   "image": "https://thinkingmachines.ai/blog/interaction-models/thumbnails/HERO_THUMB.jpg",
+   "published": "2026-05-11T00:00:00+00:00"
+  },
+  "published": "2026-05-11T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration"
+  }
+ },
+ "https://thinkingmachines.ai/blog/lora/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "How LoRA matches full training performance more broadly than expected.",
+   "image": "https://thinkingmachines.ai/blog/lora/images/cover-social.png",
+   "published": "2025-09-29T00:00:00+00:00"
+  },
+  "published": "2025-09-29T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "LoRA Without Regret"
+  }
+ },
+ "https://thinkingmachines.ai/blog/modular-manifolds/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "A geometric framework for co-designing neural net optimizers with manifold constraints.",
+   "image": "https://thinkingmachines.ai/blog/modular-manifolds/images/mm-cover-social.png",
+   "published": "2025-09-26T00:00:00+00:00"
+  },
+  "published": "2025-09-26T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "Modular Manifolds"
+  }
+ },
+ "https://thinkingmachines.ai/blog/on-policy-distillation/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "On-policy, dense supervision is a useful tool for distillation",
+   "image": "https://thinkingmachines.ai/blog/on-policy-distillation/images/distillation-social.png",
+   "published": "2025-10-27T00:00:00+00:00"
+  },
+  "published": "2025-10-27T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "On-Policy Distillation"
+  }
+ },
+ "https://thinkingmachines.ai/blog/the-future-worth-building-is-human/": {
+  "date_source": "page",
+  "first_seen": "2026-12-10T16:43:32Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "AI built for autonomy crowds people out, making us passive observers of what’s coming. We’re building toward a different future.",
+   "image": "https://thinkingmachines.ai/blog/the-future-worth-building-is-human/cover-social.png",
+   "published": "2026-07-10T00:00:00+00:00"
+  },
+  "published": "2026-07-10T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "The Future Worth Building Is Human"
+  }
+ }
+}
