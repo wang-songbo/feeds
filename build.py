@@ -22,9 +22,8 @@ ROOT = Path(__file__).resolve().parent
 def write_index() -> None:
     """docs/index.html: a small page listing every feed."""
     rows = "\n".join(
-        f'  <li><a href="{s.slug}/feed.xml">{html.escape(s.title)}</a><br>'
-        f'<code>{html.escape(s.feed_url)}</code><br>'
-        f'<small>来源：<a href="{s.home}">{html.escape(s.home)}</a></small></li>'
+        f'  <li><a href="{s.slug}/feed.xml">{html.escape(s.title)}</a>'
+        f'<div class="meta">来源：<a href="{s.home}">{html.escape(s.home.split("://", 1)[-1].rstrip("/"))}</a></div></li>'
         for s in SITES.values()
     )
     page = f"""<!DOCTYPE html>
@@ -36,17 +35,19 @@ def write_index() -> None:
 {chr(10).join(f'<link rel="alternate" type="application/atom+xml" title="{html.escape(s.title)}" href="{s.slug}/feed.xml">' for s in SITES.values())}
 <style>
   body {{ font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #222; }}
-  code {{ background: #f2f2f2; padding: .15em .4em; border-radius: 4px; word-break: break-all; }}
-  li {{ margin: 1rem 0; }} small {{ color: #666; }}
+  ul {{ padding-left: 1.2rem; }}
+  li {{ margin: 1rem 0; }}
+  .meta, footer {{ font-size: .875rem; color: #666; margin-top: .15rem; }}
+  .meta a, footer a {{ color: inherit; }}
 </style>
 </head>
 <body>
 <h1>Feeds</h1>
-<p>为没有提供订阅源的网站生成的非官方 Atom 订阅源，每小时更新。把地址加到 RSS 阅读器即可。</p>
+<p>为没有提供订阅源的网站生成的非官方 Atom 订阅源，每小时更新。复制下面的链接，添加到 RSS 阅读器即可。</p>
 <ul>
 {rows}
 </ul>
-<p><small>由 <a href="https://github.com/wang-songbo/feeds">wang-songbo/feeds</a> 自动生成，与各网站无关。内容版权归原作者。</small></p>
+<footer>由 <a href="https://github.com/wang-songbo/feeds">wang-songbo/feeds</a> 自动生成，与各网站无关。内容版权归原作者。</footer>
 </body>
 </html>
 """
