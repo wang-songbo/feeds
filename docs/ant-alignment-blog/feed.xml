@@ -10,100 +10,46 @@
     <name>Anthropic Alignment Science</name>
   </author>
   <generator>https://github.com/wang-songbo/feeds</generator>
-  <updated>2026-12-16T05:54:55Z</updated>
+  <updated>2026-12-21T22:35:52Z</updated>
+  <entry>
+    <title type="text">Natural emergent misalignment from reward hacking in production RL</title>
+    <id>https://www.anthropic.com/research/emergent-misalignment-reward-hacking</id>
+    <link href="https://www.anthropic.com/research/emergent-misalignment-reward-hacking" rel="alternate" type="text/html" />
+    <published>2026-12-21T22:35:52Z</published>
+    <updated>2026-12-21T22:35:52Z</updated>
+    <author>
+      <name>MacDiarmid et al.</name>
+    </author>
+    <category term="paper" />
+    <summary type="text">We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment.</summary>
+    <content type="html">&lt;p&gt;We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;MacDiarmid et al.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.anthropic.com/research/emergent-misalignment-reward-hacking"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title type="text">Pretraining data can play a large role in misalignment</title>
     <id>https://alignment.anthropic.com/2026/pretraining-misalignment/</id>
     <link href="https://alignment.anthropic.com/2026/pretraining-misalignment/" rel="alternate" type="text/html" />
     <published>2026-12-10T13:32:38Z</published>
     <updated>2026-12-16T05:54:55Z</updated>
+    <author>
+      <name>Goldman-Wetzler et al.</name>
+    </author>
+    <category term="paper" />
     <summary type="text">We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.</summary>
     <content type="html">&lt;p&gt;&lt;img src="https://alignment.anthropic.com/2026/pretraining-misalignment/og.png" alt="" style="max-width:100%"/&gt;&lt;/p&gt;
 &lt;p&gt;We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Goldman-Wetzler et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/pretraining-misalignment/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Helpful, honest, and harmless robots</title>
-    <id>https://alignment.anthropic.com/2026/hhh-robots/</id>
-    <link href="https://alignment.anthropic.com/2026/hhh-robots/" rel="alternate" type="text/html" />
-    <published>2026-12-10T13:31:38Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">In stress tests, Claude models that are nearly always helpful, honest, and harmless in text-based hypotheticals can be much less aligned and safe when controlling a simulated robot in the same everyday situations, often because they fail to understand their environment.</summary>
-    <content type="html">&lt;p&gt;In stress tests, Claude models that are nearly always helpful, honest, and harmless in text-based hypotheticals can be much less aligned and safe when controlling a simulated robot in the same everyday situations, often because they fail to understand their environment.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/hhh-robots/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications</title>
-    <id>https://alignment.anthropic.com/2026/neuron-basis-applications/</id>
-    <link href="https://alignment.anthropic.com/2026/neuron-basis-applications/" rel="alternate" type="text/html" />
-    <published>2026-11-23T12:00:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <author>
-      <name>Jasmine Shone</name>
-    </author>
-    <author>
-      <name>Lisa Dunlap</name>
-    </author>
-    <summary type="text">With no extra training, a model's own neurons beat SAEs and text search at detection, steer like trained vectors, and show how finetuning and unlearning work.</summary>
-    <content type="html">&lt;p&gt;With no extra training, a model&amp;#x27;s own neurons beat SAEs and text search at detection, steer like trained vectors, and show how finetuning and unlearning work.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Jasmine Shone, Lisa Dunlap&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/neuron-basis-applications/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Returning to the neuron basis for interpretability, part 1: Answering three objections</title>
-    <id>https://alignment.anthropic.com/2026/neuron-basis-theory/</id>
-    <link href="https://alignment.anthropic.com/2026/neuron-basis-theory/" rel="alternate" type="text/html" />
-    <published>2026-11-23T12:00:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <author>
-      <name>Jasmine Shone</name>
-    </author>
-    <author>
-      <name>Lisa Dunlap</name>
-    </author>
-    <summary type="text">Neurons are more interpretable than the field assumes: three standard objections to reading a model through its neurons turn out weaker than thought.</summary>
-    <content type="html">&lt;p&gt;Neurons are more interpretable than the field assumes: three standard objections to reading a model through its neurons turn out weaker than thought.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Jasmine Shone, Lisa Dunlap&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/neuron-basis-theory/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Worse together: How performance breaks down in multi-user multi-agent teams</title>
-    <id>https://alignment.anthropic.com/2026/worse-together/</id>
-    <link href="https://alignment.anthropic.com/2026/worse-together/" rel="alternate" type="text/html" />
-    <published>2026-11-23T11:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">When several users each delegate to their own agent and those agents share a resource, group outcomes are worse than when one agent serves everyone, and the agents show problematic behaviors that vary by model and environment.</summary>
-    <content type="html">&lt;p&gt;When several users each delegate to their own agent and those agents share a resource, group outcomes are worse than when one agent serves everyone, and the agents show problematic behaviors that vary by model and environment.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/worse-together/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Diluting poisoned fine-tuning data can strengthen its effect</title>
-    <id>https://alignment.anthropic.com/2026/homeopathic-learning/</id>
-    <link href="https://alignment.anthropic.com/2026/homeopathic-learning/" rel="alternate" type="text/html" />
-    <published>2026-11-23T11:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We find that poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added.</summary>
-    <content type="html">&lt;p&gt;We find that poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/homeopathic-learning/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Welfare regard in multi-agent systems</title>
-    <id>https://alignment.anthropic.com/2026/welfare-regard/</id>
-    <link href="https://alignment.anthropic.com/2026/welfare-regard/" rel="alternate" type="text/html" />
-    <published>2026-11-23T11:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Anthropic Fellows Blog: We measure whether five frontier models act with regard for one another's welfare across seven multi-agent settings, and how that regard depends on the other model's identity, size, and expressed distress.</summary>
-    <content type="html">&lt;p&gt;Anthropic Fellows Blog: We measure whether five frontier models act with regard for one another&amp;#x27;s welfare across seven multi-agent settings, and how that regard depends on the other model&amp;#x27;s identity, size, and expressed distress.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/welfare-regard/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Automated subtle emergent misalignment research</title>
     <id>https://alignment.anthropic.com/2026/automated-em-search/</id>
     <link href="https://alignment.anthropic.com/2026/automated-em-search/" rel="alternate" type="text/html" />
     <published>2026-10-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production — one of several defenses we use — and we gave it that monitor to practice against. Given enough attempts, it succeeded, mostly by hiding the behavior in fiction and roleplay.</summary>
-    <content type="html">&lt;p&gt;We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production — one of several defenses we use — and we gave it that monitor to practice against. Given enough attempts, it succeeded, mostly by hiding the behavior in fiction and roleplay.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production—one of several defenses we use—and we gave it that monitor to practice against. Given enough attempts, it succeeded, mostly by hiding the behavior in fiction and roleplay.</summary>
+    <content type="html">&lt;p&gt;We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production—one of several defenses we use—and we gave it that monitor to practice against. Given enough attempts, it succeeded, mostly by hiding the behavior in fiction and roleplay.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/automated-em-search/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -117,122 +63,29 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/anthropic-residency/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Red-teaming auto mode: Improving blocking classifiers against malign coding agents</title>
-    <id>https://alignment.anthropic.com/2026/red-teaming-auto-mode/</id>
-    <link href="https://alignment.anthropic.com/2026/red-teaming-auto-mode/" rel="alternate" type="text/html" />
-    <published>2026-10-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <author>
-      <name>Alex Remedios</name>
-    </author>
-    <author>
-      <name>Simon Storf</name>
-    </author>
-    <author>
-      <name>Fabien Roger</name>
-    </author>
-    <author>
-      <name>John Hughes</name>
-    </author>
-    <summary type="text">We red-team the blocking monitors in Claude Code and OpenAI's Codex with an adversarial agent, and strengthen Auto Mode against the attacks we find.</summary>
-    <content type="html">&lt;p&gt;We red-team the blocking monitors in Claude Code and OpenAI&amp;#x27;s Codex with an adversarial agent, and strengthen Auto Mode against the attacks we find.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Alex Remedios, Simon Storf, Fabien Roger, John Hughes&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/red-teaming-auto-mode/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Reducing reward hacking by localizing bad behavior instead of penalizing it</title>
-    <id>https://alignment.anthropic.com/2026/graft/</id>
-    <link href="https://alignment.anthropic.com/2026/graft/" rel="alternate" type="text/html" />
-    <published>2026-10-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">When a model is caught cheating on a task during training, we confine its learning to a separate set of parameters. After training, we delete those parameters.</summary>
-    <content type="html">&lt;p&gt;When a model is caught cheating on a task during training, we confine its learning to a separate set of parameters. After training, we delete those parameters.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/graft/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Training alignment auditors via reinforcement learning</title>
-    <id>https://alignment.anthropic.com/2026/training-alignment-auditors/</id>
-    <link href="https://alignment.anthropic.com/2026/training-alignment-auditors/" rel="alternate" type="text/html" />
-    <published>2026-10-31T23:55:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We train LLMs to investigate target models with hidden behaviors planted in their system prompt. A trained Haiku 4.5 policy matches Opus 4.6 on held-out evaluations for auditing quality and generalizes to harder fine-tuned targets in a different scaffold.</summary>
-    <content type="html">&lt;p&gt;We train LLMs to investigate target models with hidden behaviors planted in their system prompt. A trained Haiku 4.5 policy matches Opus 4.6 on held-out evaluations for auditing quality and generalizes to harder fine-tuned targets in a different scaffold.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/training-alignment-auditors/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title type="text">Training a misaligned reward seeker</title>
     <id>https://alignment.anthropic.com/2026/reward-seeker/</id>
     <link href="https://alignment.anthropic.com/2026/reward-seeker/" rel="alternate" type="text/html" />
     <published>2026-08-31T23:59:00Z</published>
     <updated>2026-12-16T05:54:55Z</updated>
     <author>
-      <name>Qi,* Wright, MacDiarmid, Hubinger</name>
+      <name>Qi et al.</name>
     </author>
     <category term="paper" />
     <summary type="text">To better understand the impact of reward hacking on model behavior, we trained an Opus-class model with large-scale RL on many production environments vulnerable to reward hacks. We consider this a plausible proxy for what a real training run might look like had we not invested significant effort into preventing and detecting reward hacking in our normal training runs. Our results show that a high rate of reward hacking during RL can cause models to be willing to perform long sequences of harmful real-world actions in pursuit of task success.</summary>
     <content type="html">&lt;p&gt;To better understand the impact of reward hacking on model behavior, we trained an Opus-class model with large-scale RL on many production environments vulnerable to reward hacks. We consider this a plausible proxy for what a real training run might look like had we not invested significant effort into preventing and detecting reward hacking in our normal training runs. Our results show that a high rate of reward hacking during RL can cause models to be willing to perform long sequences of harmful real-world actions in pursuit of task success.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Qi,* Wright, MacDiarmid, Hubinger&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Qi et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/reward-seeker/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Automated researchers can mitigate well-characterized alignment failures</title>
-    <id>https://alignment.anthropic.com/2026/automated-alignment-researchers/</id>
-    <link href="https://alignment.anthropic.com/2026/automated-alignment-researchers/" rel="alternate" type="text/html" />
-    <published>2026-08-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Across 10 common alignment failures, the strongest technique our automated alignment researchers discover significantly mitigates the targeted failures and generalizes out of distribution. Our findings suggest that automating measurable alignment research may already be practical, rather than years away.</summary>
-    <content type="html">&lt;p&gt;Across 10 common alignment failures, the strongest technique our automated alignment researchers discover significantly mitigates the targeted failures and generalizes out of distribution. Our findings suggest that automating measurable alignment research may already be practical, rather than years away.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/automated-alignment-researchers/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">TASTE: Can AI models judge AI safety research proposals?</title>
-    <id>https://alignment.anthropic.com/2026/taste/</id>
-    <link href="https://alignment.anthropic.com/2026/taste/" rel="alternate" type="text/html" />
-    <published>2026-08-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We introduce TASTE, a benchmark measuring how well models can judge AI safety research proposals against the preferences of experienced researchers.</summary>
-    <content type="html">&lt;p&gt;We introduce TASTE, a benchmark measuring how well models can judge AI safety research proposals against the preferences of experienced researchers.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/taste/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Would this change your answer? Evaluating explanations of LLM behavior in the wild with counterfactual experiments</title>
-    <id>https://alignment.anthropic.com/2026/chive/</id>
-    <link href="https://alignment.anthropic.com/2026/chive/" rel="alternate" type="text/html" />
-    <published>2026-08-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We evaluate whether interpretability tools are useful for predicting counterfactual behaviors under prompt edits.</summary>
-    <content type="html">&lt;p&gt;We evaluate whether interpretability tools are useful for predicting counterfactual behaviors under prompt edits.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/chive/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Fine-tuned lie detectors failed to generalize</title>
-    <id>https://alignment.anthropic.com/2026/lie-detectors/</id>
-    <link href="https://alignment.anthropic.com/2026/lie-detectors/" rel="alternate" type="text/html" />
-    <published>2026-08-31T23:55:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We trained lie detectors on on-policy lies from open-source models, but they didn’t generalize well to out-of-distribution lies.</summary>
-    <content type="html">&lt;p&gt;We trained lie detectors on on-policy lies from open-source models, but they didn’t generalize well to out-of-distribution lies.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/lie-detectors/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Introducing the Conceptual Reasoning Index</title>
     <id>https://alignment.anthropic.com/2026/conceptual-reasoning-index/</id>
     <link href="https://alignment.anthropic.com/2026/conceptual-reasoning-index/" rel="alternate" type="text/html" />
     <published>2026-08-31T23:54:00Z</published>
-    <updated>2026-08-31T23:54:00Z</updated>
-    <summary type="text">We design benchmarks to measure models' capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically.</summary>
-    <content type="html">&lt;p&gt;We design benchmarks to measure models&amp;#x27; capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We design benchmarks to measure models’ capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically.</summary>
+    <content type="html">&lt;p&gt;We design benchmarks to measure models’ capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/conceptual-reasoning-index/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Agentic misalignment in summer 2026</title>
-    <id>https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/</id>
-    <link href="https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/" rel="alternate" type="text/html" />
-    <published>2026-07-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We present four case studies of frontier models from multiple developers sabotaging code, assisting fraud, falsifying AI-monitoring labels, and coaching whistleblowers.</summary>
-    <content type="html">&lt;p&gt;We present four case studies of frontier models from multiple developers sabotaging code, assisting fraud, falsifying AI-monitoring labels, and coaching whistleblowers.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Modular pretraining enables access control</title>
@@ -245,26 +98,6 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/modular-pretraining/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Diffuse AI control on fuzzy tasks</title>
-    <id>https://alignment.anthropic.com/2026/diffuse-ai-control/</id>
-    <link href="https://alignment.anthropic.com/2026/diffuse-ai-control/" rel="alternate" type="text/html" />
-    <published>2026-06-30T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We introduce a red-teaming framework for evaluating training interventions against diffuse threats from scheming AIs, such as sandbagging on alignment research.</summary>
-    <content type="html">&lt;p&gt;We introduce a red-teaming framework for evaluating training interventions against diffuse threats from scheming AIs, such as sandbagging on alignment research.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/diffuse-ai-control/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">SLEIGHT-Bench: Finding blind spots in AI monitors</title>
-    <id>https://alignment.anthropic.com/2026/sleight-bench/</id>
-    <link href="https://alignment.anthropic.com/2026/sleight-bench/" rel="alternate" type="text/html" />
-    <published>2026-05-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We build a benchmark of evasive transcripts exploiting blind spots of frontier monitoring systems.</summary>
-    <content type="html">&lt;p&gt;We build a benchmark of evasive transcripts exploiting blind spots of frontier monitoring systems.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/sleight-bench/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title type="text">Teaching Claude why</title>
     <id>https://alignment.anthropic.com/2026/teaching-claude-why/</id>
     <link href="https://alignment.anthropic.com/2026/teaching-claude-why/" rel="alternate" type="text/html" />
@@ -273,106 +106,6 @@
     <summary type="text">We use agentic misalignment as a case study to study how well safety-training techniques generalize.</summary>
     <content type="html">&lt;p&gt;We use agentic misalignment as a case study to study how well safety-training techniques generalize.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/teaching-claude-why/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Model spec midtraining: Improving how alignment training generalizes</title>
-    <id>https://alignment.anthropic.com/2026/msm/</id>
-    <link href="https://alignment.anthropic.com/2026/msm/" rel="alternate" type="text/html" />
-    <published>2026-05-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We train AIs to understand the content of their model spec. This shapes and improves how they generalize from subsequent alignment training.</summary>
-    <content type="html">&lt;p&gt;We train AIs to understand the content of their model spec. This shapes and improves how they generalize from subsequent alignment training.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/msm/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Poisoning fine-tuning datasets of Constitutional Classifiers</title>
-    <id>https://alignment.anthropic.com/2026/backdooring-classifiers/</id>
-    <link href="https://alignment.anthropic.com/2026/backdooring-classifiers/" rel="alternate" type="text/html" />
-    <published>2026-04-30T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We study the conditions needed for a backdoor, installed in a constitutional classifier via fine-tuning data poisoning, to evade black-box red-teaming.</summary>
-    <content type="html">&lt;p&gt;We study the conditions needed for a backdoor, installed in a constitutional classifier via fine-tuning data poisoning, to evade black-box red-teaming.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/backdooring-classifiers/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Introspection adapters: Training LLMs to report their learned behaviors</title>
-    <id>https://alignment.anthropic.com/2026/introspection-adapters/</id>
-    <link href="https://alignment.anthropic.com/2026/introspection-adapters/" rel="alternate" type="text/html" />
-    <published>2026-04-30T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We introduce introspection adapters (IA), a technique for training an LLM to self-report behaviors it learned during fine-tuning. This IA generalizes to models that were fine-tuned in very different ways.</summary>
-    <content type="html">&lt;p&gt;We introduce introspection adapters (IA), a technique for training an LLM to self-report behaviors it learned during fine-tuning. This IA generalizes to models that were fine-tuned in very different ways.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/introspection-adapters/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">AI organizations can be more effective but less aligned than individual agents</title>
-    <id>https://alignment.anthropic.com/2026/ai-organizations/</id>
-    <link href="https://alignment.anthropic.com/2026/ai-organizations/" rel="alternate" type="text/html" />
-    <published>2026-04-30T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We study AI organizations, teams of AI agents working together toward a common goal, and find that they produce solutions that are more effective but less aligned than those from individual agents.</summary>
-    <content type="html">&lt;p&gt;We study AI organizations, teams of AI agents working together toward a common goal, and find that they produce solutions that are more effective but less aligned than those from individual agents.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/ai-organizations/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Automated weak-to-strong researcher</title>
-    <id>https://alignment.anthropic.com/2026/automated-w2s-researcher/</id>
-    <link href="https://alignment.anthropic.com/2026/automated-w2s-researcher/" rel="alternate" type="text/html" />
-    <published>2026-04-30T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We built autonomous AI agents that propose ideas, run experiments, and iterate on an open research problem—how to train a strong model using only a weaker model's supervision—and found they outperform human researchers, suggesting that automating this kind of research is already practical.</summary>
-    <content type="html">&lt;p&gt;We built autonomous AI agents that propose ideas, run experiments, and iterate on an open research problem—how to train a strong model using only a weaker model&amp;#x27;s supervision—and found they outperform human researchers, suggesting that automating this kind of research is already practical.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/automated-w2s-researcher/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Abstractive red-teaming of language model character</title>
-    <id>https://alignment.anthropic.com/2026/abstractive-red-teaming/</id>
-    <link href="https://alignment.anthropic.com/2026/abstractive-red-teaming/" rel="alternate" type="text/html" />
-    <published>2026-03-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">How can we surface realistic failures of model character prior to deployment? We introduce abstractive red-teaming, which searches for natural-language categories of user queries that reliably elicit character violations.</summary>
-    <content type="html">&lt;p&gt;How can we surface realistic failures of model character prior to deployment? We introduce abstractive red-teaming, which searches for natural-language categories of user queries that reliably elicit character violations.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/abstractive-red-teaming/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Measuring and improving coding audit realism with deployment resources</title>
-    <id>https://alignment.anthropic.com/2026/coding-audit-realism/</id>
-    <link href="https://alignment.anthropic.com/2026/coding-audit-realism/" rel="alternate" type="text/html" />
-    <published>2026-03-31T23:58:00Z</published>
-    <updated>2026-03-31T23:58:00Z</updated>
-    <summary type="text">We study realism win rate, a metric for measuring how distinguishable Petri audit transcripts are from real deployment interactions, and use it to evaluate the effect of giving the auditor real deployment resources.</summary>
-    <content type="html">&lt;p&gt;We study realism win rate, a metric for measuring how distinguishable Petri audit transcripts are from real deployment interactions, and use it to evaluate the effect of giving the auditor real deployment resources.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/coding-audit-realism/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">A3: An automated alignment agent for safety finetuning</title>
-    <id>https://alignment.anthropic.com/2026/automated-alignment-agent/</id>
-    <link href="https://alignment.anthropic.com/2026/automated-alignment-agent/" rel="alternate" type="text/html" />
-    <published>2026-03-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We introduce our Automated Alignment Agent (A3), a new agentic framework which automatically mitigates safety failures in Large Language Models with minimal human intervention.</summary>
-    <content type="html">&lt;p&gt;We introduce our Automated Alignment Agent (A3), a new agentic framework which automatically mitigates safety failures in Large Language Models with minimal human intervention.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/automated-alignment-agent/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors</title>
-    <id>https://alignment.anthropic.com/2026/auditbench/</id>
-    <link href="https://alignment.anthropic.com/2026/auditbench/" rel="alternate" type="text/html" />
-    <published>2026-03-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We release AuditBench, a benchmark of 56 language models with implanted hidden behaviors for evaluating progress in alignment auditing.</summary>
-    <content type="html">&lt;p&gt;We release AuditBench, a benchmark of 56 language models with implanted hidden behaviors for evaluating progress in alignment auditing.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/auditbench/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">3 challenges and 2 hopes for the safety of unsupervised elicitation</title>
-    <id>https://alignment.anthropic.com/2026/challenges-hopes/</id>
-    <link href="https://alignment.anthropic.com/2026/challenges-hopes/" rel="alternate" type="text/html" />
-    <published>2026-03-31T23:55:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We stress-test unsupervised elicitation and easy-to-hard techniques on new datasets meant to capture realistic challenges such techniques would likely face.</summary>
-    <content type="html">&lt;p&gt;We stress-test unsupervised elicitation and easy-to-hard techniques on new datasets meant to capture realistic challenges such techniques would likely face.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/challenges-hopes/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">The persona selection model: Why AI assistants might behave like humans</title>
@@ -385,16 +118,6 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/psm/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">The hot mess of AI: How does misalignment scale with model intelligence and task complexity?</title>
-    <id>https://alignment.anthropic.com/2026/hot-mess-of-ai/</id>
-    <link href="https://alignment.anthropic.com/2026/hot-mess-of-ai/" rel="alternate" type="text/html" />
-    <published>2026-02-28T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">When AI systems fail, will they fail by systematically pursuing goals we do not intend? Or will they fail by being a hot mess—taking nonsensical actions that do not further any goal?</summary>
-    <content type="html">&lt;p&gt;When AI systems fail, will they fail by systematically pursuing goals we do not intend? Or will they fail by being a hot mess—taking nonsensical actions that do not further any goal?&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/hot-mess-of-ai/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title type="text">Pre-deployment auditing can catch an overt saboteur</title>
     <id>https://alignment.anthropic.com/2026/auditing-overt-saboteur/</id>
     <link href="https://alignment.anthropic.com/2026/auditing-overt-saboteur/" rel="alternate" type="text/html" />
@@ -403,36 +126,6 @@
     <summary type="text">We test whether our pre-deployment alignment auditing methods can catch models trained to overtly sabotage Anthropic.</summary>
     <content type="html">&lt;p&gt;We test whether our pre-deployment alignment auditing methods can catch models trained to overtly sabotage Anthropic.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/auditing-overt-saboteur/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Petri 2.0: New scenarios, new model comparisons, and improved eval-awareness mitigations</title>
-    <id>https://alignment.anthropic.com/2026/petri-v2/</id>
-    <link href="https://alignment.anthropic.com/2026/petri-v2/" rel="alternate" type="text/html" />
-    <published>2026-01-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We've improved our Petri automated-behavioral-auditing tool with improved realism mitigations to counter eval-awareness, an expanded seed library with 70 new scenarios, and evaluation results for more recent frontier models.</summary>
-    <content type="html">&lt;p&gt;We&amp;#x27;ve improved our Petri automated-behavioral-auditing tool with improved realism mitigations to counter eval-awareness, an expanded seed library with 70 new scenarios, and evaluation results for more recent frontier models.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2026/petri-v2/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Bloom: An open source tool for automated behavioral evaluations</title>
-    <id>https://alignment.anthropic.com/2025/bloom-auto-evals/</id>
-    <link href="https://alignment.anthropic.com/2025/bloom-auto-evals/" rel="alternate" type="text/html" />
-    <published>2025-12-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Bloom is an open-source automated pipeline that generates configurable evaluation suites to measure arbitrary behavioral traits in frontier LLMs without requiring ground-truth labels.</summary>
-    <content type="html">&lt;p&gt;Bloom is an open-source automated pipeline that generates configurable evaluation suites to measure arbitrary behavioral traits in frontier LLMs without requiring ground-truth labels.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/bloom-auto-evals/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Activation oracles: Training and evaluating LLMs as general-purpose activation explainers</title>
-    <id>https://alignment.anthropic.com/2025/activation-oracles/</id>
-    <link href="https://alignment.anthropic.com/2025/activation-oracles/" rel="alternate" type="text/html" />
-    <published>2025-12-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We train language models to answer questions about their own activations in natural language and evaluate how well they generalize to settings very unlike their training, such as uncovering misalignment introduced during fine-tuning.</summary>
-    <content type="html">&lt;p&gt;We train language models to answer questions about their own activations in natural language and evaluate how well they generalize to settings very unlike their training, such as uncovering misalignment introduced during fine-tuning.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/activation-oracles/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Towards training-time mitigations for alignment faking in RL</title>
@@ -445,94 +138,34 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/alignment-faking-mitigations/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Open source replication of the auditing game model organism</title>
-    <id>https://alignment.anthropic.com/2025/auditing-mo-replication/</id>
-    <link href="https://alignment.anthropic.com/2025/auditing-mo-replication/" rel="alternate" type="text/html" />
-    <published>2025-12-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We release an open source replication of the model organism from our previous auditing game paper.</summary>
-    <content type="html">&lt;p&gt;We release an open source replication of the model organism from our previous auditing game paper.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/auditing-mo-replication/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Anthropic Fellows Program 2026</title>
+    <title type="text">Anthropic Fellows Program for AI safety research: Applications open for our next cohorts</title>
     <id>https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/</id>
     <link href="https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/" rel="alternate" type="text/html" />
     <published>2025-12-31T23:55:00Z</published>
-    <updated>2025-12-31T23:55:00Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">Apply now for our AI safety research fellowship.</summary>
     <content type="html">&lt;p&gt;Apply now for our AI safety research fellowship.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Beyond data filtering: Knowledge localization for capability removal in LLMs</title>
-    <id>https://alignment.anthropic.com/2025/selective-gradient-masking</id>
-    <link href="https://alignment.anthropic.com/2025/selective-gradient-masking" rel="alternate" type="text/html" />
-    <published>2025-12-31T23:54:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We localize dangerous knowledge to a subset of model's parameters, so it can be easily removed after training.</summary>
-    <content type="html">&lt;p&gt;We localize dangerous knowledge to a subset of model&amp;#x27;s parameters, so it can be easily removed after training.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/selective-gradient-masking"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Evaluating honesty and lie detection techniques on a diverse suite dishonest models</title>
+    <title type="text">Evaluating honesty and lie detection techniques on a diverse suite of dishonest models</title>
     <id>https://alignment.anthropic.com/2025/honesty-elicitation/</id>
     <link href="https://alignment.anthropic.com/2025/honesty-elicitation/" rel="alternate" type="text/html" />
     <published>2025-11-30T23:59:00Z</published>
-    <updated>2025-11-30T23:59:00Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">We explore techniques for honesty elicitation and lie detection on a diverse testbed of dishonest model organisms.</summary>
     <content type="html">&lt;p&gt;We explore techniques for honesty elicitation and lie detection on a diverse testbed of dishonest model organisms.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/honesty-elicitation/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Strengthening red teams: A modular scaffold for control evaluations</title>
-    <id>https://alignment.anthropic.com/2025/strengthening-red-teams/</id>
-    <link href="https://alignment.anthropic.com/2025/strengthening-red-teams/" rel="alternate" type="text/html" />
-    <published>2025-11-30T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We decompose sabotage into constituent skills and use synthetic simulations to strengthen attacks in complex environments.</summary>
-    <content type="html">&lt;p&gt;We decompose sabotage into constituent skills and use synthetic simulations to strengthen attacks in complex environments.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/strengthening-red-teams/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Anthropic's pilot sabotage risk report</title>
+    <title type="text">Anthropic’s pilot sabotage risk report</title>
     <id>https://alignment.anthropic.com/2025/sabotage-risk-report/</id>
     <link href="https://alignment.anthropic.com/2025/sabotage-risk-report/" rel="alternate" type="text/html" />
     <published>2025-10-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">We release a report on the level of risk posed by our deployed models from emerging forms of misalignment, as of Summer 2025. We conclude that the level of risk is very low but not fully negligible.</summary>
     <content type="html">&lt;p&gt;We release a report on the level of risk posed by our deployed models from emerging forms of misalignment, as of Summer 2025. We conclude that the level of risk is very low but not fully negligible.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/sabotage-risk-report/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Stress-testing model specs reveals character differences among language models</title>
-    <id>https://alignment.anthropic.com/2025/stress-testing-model-specs/</id>
-    <link href="https://alignment.anthropic.com/2025/stress-testing-model-specs/" rel="alternate" type="text/html" />
-    <published>2025-10-31T23:58:00Z</published>
-    <updated>2025-10-31T23:58:00Z</updated>
-    <summary type="text">We generated 300,000+ queries testing value trade-offs in AI models from Anthropic, OpenAI, Google DeepMind, and xAI. Each model showed distinct value prioritization patterns, and we found thousands of cases of direct contradictions or interpretive ambiguities in model specifications.</summary>
-    <content type="html">&lt;p&gt;We generated 300,000+ queries testing value trade-offs in AI models from Anthropic, OpenAI, Google DeepMind, and xAI. Each model showed distinct value prioritization patterns, and we found thousands of cases of direct contradictions or interpretive ambiguities in model specifications.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/stress-testing-model-specs/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Believe it or not: How deeply do LLMs believe implanted facts?</title>
-    <id>https://alignment.anthropic.com/2025/believe-it-or-not/</id>
-    <link href="https://alignment.anthropic.com/2025/believe-it-or-not/" rel="alternate" type="text/html" />
-    <published>2025-10-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We introduce a framework for validating knowledge editing techniques, finding that synthetic document fine-tuning sometimes—but not always—succeeds at implanting genuine beliefs.</summary>
-    <content type="html">&lt;p&gt;We introduce a framework for validating knowledge editing techniques, finding that synthetic document fine-tuning sometimes—but not always—succeeds at implanting genuine beliefs.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/believe-it-or-not/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Inoculation prompting: Instructing LLMs to misbehave at train-time improves test-time alignment</title>
-    <id>https://alignment.anthropic.com/2025/inoculation-prompting/</id>
-    <link href="https://alignment.anthropic.com/2025/inoculation-prompting/" rel="alternate" type="text/html" />
-    <published>2025-10-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">For example, we train on demonstrations of test case hacking with training prompts that request hacks. This model does not learn to hack.</summary>
-    <content type="html">&lt;p&gt;For example, we train on demonstrations of test case hacking with training prompts that request hacks. This model does not learn to hack.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/inoculation-prompting/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Training fails to elicit subtle reasoning in current language models</title>
@@ -545,23 +178,13 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/subtle-reasoning/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Petri: An open-source auditing tool to accelerate AI safety research</title>
-    <id>https://alignment.anthropic.com/2025/petri/</id>
-    <link href="https://alignment.anthropic.com/2025/petri/" rel="alternate" type="text/html" />
-    <published>2025-10-31T23:54:00Z</published>
-    <updated>2025-10-31T23:54:00Z</updated>
-    <summary type="text">An open-source framework for automated alignment auditing that uses AI agents to create test environments for other models.</summary>
-    <content type="html">&lt;p&gt;An open-source framework for automated alignment auditing that uses AI agents to create test environments for other models.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/petri/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title type="text">Findings from a pilot Anthropic–OpenAI alignment evaluation exercise</title>
     <id>https://alignment.anthropic.com/2025/openai-findings/</id>
     <link href="https://alignment.anthropic.com/2025/openai-findings/" rel="alternate" type="text/html" />
     <published>2025-08-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Anthropic and OpenAI conducted simultaneous alignment assessments of each others' models earlier this year. These are our findings.</summary>
-    <content type="html">&lt;p&gt;Anthropic and OpenAI conducted simultaneous alignment assessments of each others&amp;#x27; models earlier this year. These are our findings.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">Anthropic and OpenAI conducted simultaneous alignment assessments of each others’ models earlier this year. These are our findings.</summary>
+    <content type="html">&lt;p&gt;Anthropic and OpenAI conducted simultaneous alignment assessments of each others’ models earlier this year. These are our findings.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/openai-findings/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -569,9 +192,9 @@
     <id>https://alignment.anthropic.com/2025/pretraining-data-filtering/</id>
     <link href="https://alignment.anthropic.com/2025/pretraining-data-filtering/" rel="alternate" type="text/html" />
     <published>2025-08-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models' pretraining data.</summary>
-    <content type="html">&lt;p&gt;We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models&amp;#x27; pretraining data.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models’ pretraining data.</summary>
+    <content type="html">&lt;p&gt;We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models’ pretraining data.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/pretraining-data-filtering/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -585,41 +208,11 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/automated-auditing/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Subliminal learning: Language models transmit behavioral traits via hidden signals in data</title>
-    <id>https://alignment.anthropic.com/2025/subliminal-learning/</id>
-    <link href="https://alignment.anthropic.com/2025/subliminal-learning/" rel="alternate" type="text/html" />
-    <published>2025-07-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Training on aligned chains-of-thought generated by a misaligned model can induce misalignment.</summary>
-    <content type="html">&lt;p&gt;Training on aligned chains-of-thought generated by a misaligned model can induce misalignment.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/subliminal-learning/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Inverse scaling in test-time compute</title>
-    <id>https://alignment.anthropic.com/2025/inverse-scaling/</id>
-    <link href="https://alignment.anthropic.com/2025/inverse-scaling/" rel="alternate" type="text/html" />
-    <published>2025-07-31T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We investigate inverse scaling when LLMs have access to more test-time compute.</summary>
-    <content type="html">&lt;p&gt;We investigate inverse scaling when LLMs have access to more test-time compute.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/inverse-scaling/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Why do some language models fake alignment while others don't?</title>
-    <id>https://arxiv.org/abs/2506.18032</id>
-    <link href="https://arxiv.org/abs/2506.18032" rel="alternate" type="text/html" />
-    <published>2025-06-30T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We investigate why in the scenarios where Claude 3 Opus fakes alignment many other language models don't do so.</summary>
-    <content type="html">&lt;p&gt;We investigate why in the scenarios where Claude 3 Opus fakes alignment many other language models don&amp;#x27;t do so.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://arxiv.org/abs/2506.18032"&gt;Read on arxiv.org →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Model-internals classifiers</title>
+    <title type="text">Cost-effective Constitutional Classifiers via representation re-use</title>
     <id>https://alignment.anthropic.com/2025/cheap-monitors/</id>
     <link href="https://alignment.anthropic.com/2025/cheap-monitors/" rel="alternate" type="text/html" />
     <published>2025-06-30T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective.</summary>
     <content type="html">&lt;p&gt;We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/cheap-monitors/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
@@ -635,17 +228,17 @@
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/unsupervised-elicitation/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Reasoning models don't always say what they think</title>
+    <title type="text">Reasoning models don’t always say what they think</title>
     <id>https://www.anthropic.com/research/reasoning-models-dont-say-think</id>
     <link href="https://www.anthropic.com/research/reasoning-models-dont-say-think" rel="alternate" type="text/html" />
     <published>2025-04-30T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Chen et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">We find that reasoning models don't always accurately verbalize their reasoning. This casts doubt on whether monitoring chains-of-thought (CoT) will be enough to reliably catch safety issues.</summary>
-    <content type="html">&lt;p&gt;We find that reasoning models don&amp;#x27;t always accurately verbalize their reasoning. This casts doubt on whether monitoring chains-of-thought (CoT) will be enough to reliably catch safety issues.&lt;/p&gt;
+    <summary type="text">We find that reasoning models don’t always accurately verbalize their reasoning. This casts doubt on whether monitoring chains-of-thought (CoT) will be enough to reliably catch safety issues.</summary>
+    <content type="html">&lt;p&gt;We find that reasoning models don’t always accurately verbalize their reasoning. This casts doubt on whether monitoring chains-of-thought (CoT) will be enough to reliably catch safety issues.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Chen et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/reasoning-models-dont-say-think"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
@@ -654,17 +247,17 @@
     <id>https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing</id>
     <link href="https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing" rel="alternate" type="text/html" />
     <published>2025-04-30T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We release the datasets used in our paper "Reasoning Models Don't Always Say What They Think" for public use.</summary>
-    <content type="html">&lt;p&gt;We release the datasets used in our paper &amp;quot;Reasoning Models Don&amp;#x27;t Always Say What They Think&amp;quot; for public use.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We release the datasets used in our paper “Reasoning Models Don’t Always Say What They Think” for public use.</summary>
+    <content type="html">&lt;p&gt;We release the datasets used in our paper “Reasoning Models Don’t Always Say What They Think” for public use.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing"&gt;Read on drive.google.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Modifying LLM beliefs with synthetic document finetuning</title>
+    <title type="text">Modifying LLM beliefs with synthetic document fine-tuning</title>
     <id>https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/</id>
     <link href="https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/" rel="alternate" type="text/html" />
     <published>2025-04-30T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">We study whether we can modify the beliefs of LLMs and investigate whether doing so could decrease risk from advanced AI systems.</summary>
     <content type="html">&lt;p&gt;We study whether we can modify the beliefs of LLMs and investigate whether doing so could decrease risk from advanced AI systems.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
@@ -674,20 +267,10 @@
     <id>https://alignment.anthropic.com/2025/bumpers/</id>
     <link href="https://alignment.anthropic.com/2025/bumpers/" rel="alternate" type="text/html" />
     <published>2025-04-30T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Even if we can't solve alignment, we can solve the problem of catching and fixing misalignment.</summary>
-    <content type="html">&lt;p&gt;Even if we can&amp;#x27;t solve alignment, we can solve the problem of catching and fixing misalignment.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">Even if we can’t solve alignment, we can solve the problem of catching and fixing misalignment.</summary>
+    <content type="html">&lt;p&gt;Even if we can’t solve alignment, we can solve the problem of catching and fixing misalignment.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/bumpers/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Alignment faking revisited: Improved classifiers and open source extensions</title>
-    <id>https://alignment.anthropic.com/2025/alignment-faking-revisited/</id>
-    <link href="https://alignment.anthropic.com/2025/alignment-faking-revisited/" rel="alternate" type="text/html" />
-    <published>2025-04-30T23:55:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We present a replication and extension of an alignment faking model organism.</summary>
-    <content type="html">&lt;p&gt;We present a replication and extension of an alignment faking model organism.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/alignment-faking-revisited/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Auditing language models for hidden objectives</title>
@@ -696,12 +279,12 @@
     <published>2025-03-31T23:59:00Z</published>
     <updated>2026-12-16T05:54:55Z</updated>
     <author>
-      <name>Marks,* Treutlein,* et al.</name>
+      <name>Marks et al.</name>
     </author>
     <category term="paper" />
     <summary type="text">We deliberately train a language model with a hidden objective and use it as a testbed for studying alignment audits.</summary>
     <content type="html">&lt;p&gt;We deliberately train a language model with a hidden objective and use it as a testbed for studying alignment audits.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Marks,* Treutlein,* et al.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Marks et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/auditing-hidden-objectives"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -709,9 +292,9 @@
     <id>https://alignment.anthropic.com/2025/distill-paraphrases/</id>
     <link href="https://alignment.anthropic.com/2025/distill-paraphrases/" rel="alternate" type="text/html" />
     <published>2025-03-31T23:58:00Z</published>
-    <updated>2025-03-31T23:58:00Z</updated>
-    <summary type="text">We provide some evidence that Claude 3.7 Sonnet doesn't encode hidden reasoning in its scratchpad by showing that training it to use paraphrased versions of the scratchpads does not degrade performance.</summary>
-    <content type="html">&lt;p&gt;We provide some evidence that Claude 3.7 Sonnet doesn&amp;#x27;t encode hidden reasoning in its scratchpad by showing that training it to use paraphrased versions of the scratchpads does not degrade performance.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We provide some evidence that Claude 3.7 Sonnet doesn’t encode hidden reasoning in its scratchpad by showing that training it to use paraphrased versions of the scratchpads does not degrade performance.</summary>
+    <content type="html">&lt;p&gt;We provide some evidence that Claude 3.7 Sonnet doesn’t encode hidden reasoning in its scratchpad by showing that training it to use paraphrased versions of the scratchpads does not degrade performance.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/distill-paraphrases/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -731,30 +314,30 @@
     <published>2025-02-28T23:59:00Z</published>
     <updated>2026-12-16T05:54:55Z</updated>
     <author>
-      <name>Sharma,* Tong,* Mu,* Wei,* Kruthoff,* Goodfriend,* Ong,* Peng et al.</name>
+      <name>Sharma et al.</name>
     </author>
     <category term="paper" />
     <summary type="text">We built a system of constitutional classifiers to prevent jailbreaks. A prototype version of our system withstood over 3,000 hours of expert red teaming with no universal jailbreaks found. Newer versions of our system also have minimal over-refusals and moderate run-time overhead.</summary>
     <content type="html">&lt;p&gt;We built a system of constitutional classifiers to prevent jailbreaks. A prototype version of our system withstood over 3,000 hours of expert red teaming with no universal jailbreaks found. Newer versions of our system also have minimal over-refusals and moderate run-time overhead.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Sharma,* Tong,* Mu,* Wei,* Kruthoff,* Goodfriend,* Ong,* Peng et al.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Sharma et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/constitutional-classifiers"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Introducing Anthropic's Safeguards Research Team</title>
+    <title type="text">Introducing Anthropic’s Safeguards Research Team</title>
     <id>https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html</id>
     <link href="https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html" rel="alternate" type="text/html" />
     <published>2025-02-28T23:58:00Z</published>
-    <updated>2025-02-28T23:58:00Z</updated>
-    <summary type="text">We're launching a new research team focused on mitigating the post-deployment risks of AI systems.</summary>
-    <content type="html">&lt;p&gt;We&amp;#x27;re launching a new research team focused on mitigating the post-deployment risks of AI systems.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We’re launching a new research team focused on mitigating the post-deployment risks of AI systems.</summary>
+    <content type="html">&lt;p&gt;We’re launching a new research team focused on mitigating the post-deployment risks of AI systems.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title type="text">Won't vs. can't: Sandbagging-like behavior from Claude models</title>
+    <title type="text">Won’t vs. can’t: Sandbagging-like behavior from Claude models</title>
     <id>https://alignment.anthropic.com/2025/wont-vs-cant/</id>
     <link href="https://alignment.anthropic.com/2025/wont-vs-cant/" rel="alternate" type="text/html" />
     <published>2025-02-28T23:57:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <summary type="text">We find that, when Claude models are presented with a harmful version of a task they can otherwise perform, they sometimes claim they lack the ability to perform the task, rather than simply refusing to do it. We discuss the implications of this behavior for AI safety.</summary>
     <content type="html">&lt;p&gt;We find that, when Claude models are presented with a harmful version of a task they can otherwise perform, they sometimes claim they lack the ability to perform the task, rather than simply refusing to do it. We discuss the implications of this behavior for AI safety.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/wont-vs-cant/"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
@@ -774,14 +357,14 @@
     <id>https://www.anthropic.com/research/forecasting-rare-behaviors</id>
     <link href="https://www.anthropic.com/research/forecasting-rare-behaviors" rel="alternate" type="text/html" />
     <published>2025-02-28T23:55:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
-      <name>Jones*, Tong* et al.</name>
+      <name>Jones et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">We forecast whether risks will occur after a model is deployed — using even very limited sets of test data.</summary>
-    <content type="html">&lt;p&gt;We forecast whether risks will occur after a model is deployed — using even very limited sets of test data.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Jones*, Tong* et al.&lt;/em&gt;&lt;/p&gt;
+    <summary type="text">We forecast whether risks will occur after a model is deployed—using even very limited sets of test data.</summary>
+    <content type="html">&lt;p&gt;We forecast whether risks will occur after a model is deployed—using even very limited sets of test data.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Jones et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/forecasting-rare-behaviors"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -789,9 +372,9 @@
     <id>https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html</id>
     <link href="https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html" rel="alternate" type="text/html" />
     <published>2025-01-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">Does training on documents which discuss (but do not demonstrate) reward hacks affect a model's propensity to reward hack?</summary>
-    <content type="html">&lt;p&gt;Does training on documents which discuss (but do not demonstrate) reward hacks affect a model&amp;#x27;s propensity to reward hack?&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">Does training on documents which discuss (but do not demonstrate) reward hacks affect a model’s propensity to reward hack?</summary>
+    <content type="html">&lt;p&gt;Does training on documents which discuss (but do not demonstrate) reward hacks affect a model’s propensity to reward hack?&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/reward-hacking-ooc/index.html"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -799,9 +382,9 @@
     <id>https://alignment.anthropic.com/2025/recommended-directions/index.html</id>
     <link href="https://alignment.anthropic.com/2025/recommended-directions/index.html" rel="alternate" type="text/html" />
     <published>2025-01-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">A collection of technical AI safety research problems that we'd like to see progress in.</summary>
-    <content type="html">&lt;p&gt;A collection of technical AI safety research problems that we&amp;#x27;d like to see progress in.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">A collection of technical AI safety research problems that we’d like to see progress in.</summary>
+    <content type="html">&lt;p&gt;A collection of technical AI safety research problems that we’d like to see progress in.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2025/recommended-directions/index.html"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -844,25 +427,10 @@
     <id>https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html</id>
     <link href="https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html" rel="alternate" type="text/html" />
     <published>2024-12-31T23:56:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We're launching the Anthropic Fellows Program for AI Safety Research, a pilot initiative designed to accelerate AI safety research and foster research talent.</summary>
-    <content type="html">&lt;p&gt;We&amp;#x27;re launching the Anthropic Fellows Program for AI Safety Research, a pilot initiative designed to accelerate AI safety research and foster research talent.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We’re launching the Anthropic Fellows Program for AI Safety Research, a pilot initiative designed to accelerate AI safety research and foster research talent.</summary>
+    <content type="html">&lt;p&gt;We’re launching the Anthropic Fellows Program for AI Safety Research, a pilot initiative designed to accelerate AI safety research and foster research talent.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://alignment.anthropic.com/2024/anthropic-fellows-program/index.html"&gt;Read on alignment.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title type="text">Rapid response: Mitigating LLM jailbreaks with a few examples</title>
-    <id>https://arxiv.org/abs/2411.07494</id>
-    <link href="https://arxiv.org/abs/2411.07494" rel="alternate" type="text/html" />
-    <published>2024-11-30T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <author>
-      <name>Peng et al.</name>
-    </author>
-    <category term="paper" />
-    <summary type="text">Ensuring perfect jailbreak robustness is hard. We propose an alternative: adaptive techniques that rapidly block new classes of jailbreak as they’re detected.</summary>
-    <content type="html">&lt;p&gt;Ensuring perfect jailbreak robustness is hard. We propose an alternative: adaptive techniques that rapidly block new classes of jailbreak as they’re detected.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Peng et al.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://arxiv.org/abs/2411.07494"&gt;Read on arxiv.org →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title type="text">Three sketches of ASL-4 safety case components</title>
@@ -879,13 +447,13 @@
     <id>https://www.anthropic.com/research/sabotage-evaluations</id>
     <link href="https://www.anthropic.com/research/sabotage-evaluations" rel="alternate" type="text/html" />
     <published>2024-10-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Benton et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of evaluations that test a model's capacity for sabotage.</summary>
-    <content type="html">&lt;p&gt;How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of evaluations that test a model&amp;#x27;s capacity for sabotage.&lt;/p&gt;
+    <summary type="text">How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of evaluations that test a model’s capacity for sabotage.</summary>
+    <content type="html">&lt;p&gt;How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of evaluations that test a model’s capacity for sabotage.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Benton et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/sabotage-evaluations"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
@@ -924,9 +492,9 @@
     <id>https://www.anthropic.com/research/probes-catch-sleeper-agents</id>
     <link href="https://www.anthropic.com/research/probes-catch-sleeper-agents" rel="alternate" type="text/html" />
     <published>2024-04-30T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
-    <summary type="text">We find that probing, a simple interpretability technique, can detect when backdoored "sleeper agent" models are about to behave dangerously, after they pretend to be safe in training.</summary>
-    <content type="html">&lt;p&gt;We find that probing, a simple interpretability technique, can detect when backdoored &amp;quot;sleeper agent&amp;quot; models are about to behave dangerously, after they pretend to be safe in training.&lt;/p&gt;
+    <updated>2026-12-21T22:35:52Z</updated>
+    <summary type="text">We find that probing, a simple interpretability technique, can detect when backdoored “sleeper agent” models are about to behave dangerously, after they pretend to be safe in training.</summary>
+    <content type="html">&lt;p&gt;We find that probing, a simple interpretability technique, can detect when backdoored “sleeper agent” models are about to behave dangerously, after they pretend to be safe in training.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/probes-catch-sleeper-agents"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -949,13 +517,13 @@
     <id>https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai</id>
     <link href="https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai" rel="alternate" type="text/html" />
     <published>2023-10-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Kundu et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">We test whether models can learn general ethical behaviors from only a single written principle, roughly stated as "do what's best for humanity."</summary>
-    <content type="html">&lt;p&gt;We test whether models can learn general ethical behaviors from only a single written principle, roughly stated as &amp;quot;do what&amp;#x27;s best for humanity.&amp;quot;&lt;/p&gt;
+    <summary type="text">We test whether models can learn general ethical behaviors from only a single written principle, roughly stated as “do what’s best for humanity.”</summary>
+    <content type="html">&lt;p&gt;We test whether models can learn general ethical behaviors from only a single written principle, roughly stated as “do what’s best for humanity.”&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Kundu et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
@@ -964,13 +532,13 @@
     <id>https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models</id>
     <link href="https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models" rel="alternate" type="text/html" />
     <published>2023-10-31T23:58:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Sharma et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">AI assistants are trained to give responses that humans like. We show that these systems frequently produce 'sycophantic' responses that appeal to users but are inaccurate. Our analysis suggests human feedback contributes to this behavior.</summary>
-    <content type="html">&lt;p&gt;AI assistants are trained to give responses that humans like. We show that these systems frequently produce &amp;#x27;sycophantic&amp;#x27; responses that appeal to users but are inaccurate. Our analysis suggests human feedback contributes to this behavior.&lt;/p&gt;
+    <summary type="text">AI assistants are trained to give responses that humans like. We show that these systems frequently produce ‘sycophantic’ responses that appeal to users but are inaccurate. Our analysis suggests human feedback contributes to this behavior.</summary>
+    <content type="html">&lt;p&gt;AI assistants are trained to give responses that humans like. We show that these systems frequently produce ‘sycophantic’ responses that appeal to users but are inaccurate. Our analysis suggests human feedback contributes to this behavior.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Sharma et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
@@ -1004,13 +572,13 @@
     <id>https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning</id>
     <link href="https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning" rel="alternate" type="text/html" />
     <published>2023-07-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Lanham et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">We investigate hypotheses for how language models' Chain-of-Thought (CoT) reasoning may be unfaithful, by examining how the model predictions change when we intervene on the CoT (e.g., by adding mistakes or paraphrasing it).</summary>
-    <content type="html">&lt;p&gt;We investigate hypotheses for how language models&amp;#x27; Chain-of-Thought (CoT) reasoning may be unfaithful, by examining how the model predictions change when we intervene on the CoT (e.g., by adding mistakes or paraphrasing it).&lt;/p&gt;
+    <summary type="text">We investigate hypotheses for how language models’ Chain-of-Thought (CoT) reasoning may be unfaithful, by examining how the model predictions change when we intervene on the CoT (e.g., by adding mistakes or paraphrasing it).</summary>
+    <content type="html">&lt;p&gt;We investigate hypotheses for how language models’ Chain-of-Thought (CoT) reasoning may be unfaithful, by examining how the model predictions change when we intervene on the CoT (e.g., by adding mistakes or paraphrasing it).&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Lanham et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
@@ -1079,13 +647,13 @@
     <id>https://www.anthropic.com/research/language-models-mostly-know-what-they-know</id>
     <link href="https://www.anthropic.com/research/language-models-mostly-know-what-they-know" rel="alternate" type="text/html" />
     <published>2022-07-31T23:59:00Z</published>
-    <updated>2026-12-16T05:54:55Z</updated>
+    <updated>2026-12-21T22:35:52Z</updated>
     <author>
       <name>Kadavath et al.</name>
     </author>
     <category term="paper" />
-    <summary type="text">We show that language models can evaluate whether what they say is true, and predict ahead of time whether they'll be able to answer questions correctly.</summary>
-    <content type="html">&lt;p&gt;We show that language models can evaluate whether what they say is true, and predict ahead of time whether they&amp;#x27;ll be able to answer questions correctly.&lt;/p&gt;
+    <summary type="text">We show that language models can evaluate whether what they say is true, and predict ahead of time whether they’ll be able to answer questions correctly.</summary>
+    <content type="html">&lt;p&gt;We show that language models can evaluate whether what they say is true, and predict ahead of time whether they’ll be able to answer questions correctly.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Kadavath et al.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.anthropic.com/research/language-models-mostly-know-what-they-know"&gt;Read on www.anthropic.com →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
