@@ -10,7 +10,22 @@
     <name>Thinking Machines Lab</name>
   </author>
   <generator>https://github.com/wang-songbo/feeds</generator>
-  <updated>2026-11-13T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <entry>
+    <title type="text">Taming Reward Seeking in Inkling 2 Small and Mini</title>
+    <id>https://thinkingmachines.ai/blog/taming-reward-seeking/</id>
+    <link href="https://thinkingmachines.ai/blog/taming-reward-seeking/" rel="alternate" type="text/html" />
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Thinking Machines</name>
+    </author>
+    <summary type="text">How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.</summary>
+    <content type="html">&lt;p&gt;&lt;img src="https://thinkingmachines.ai/blog/taming-reward-seeking/images/cover-social.png" alt="" style="max-width:100%"/&gt;&lt;/p&gt;
+&lt;p&gt;How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Thinking Machines&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://thinkingmachines.ai/blog/taming-reward-seeking/"&gt;Read on thinkingmachines.ai →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title type="text">End‑to‑End 4‑Bit Training</title>
     <id>https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</id>

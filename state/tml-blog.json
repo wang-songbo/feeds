@@ -118,6 +118,23 @@
    "title": "On-Policy Distillation"
   }
  },
+ "https://thinkingmachines.ai/blog/taming-reward-seeking/": {
+  "date_source": "page",
+  "first_seen": "2026-12-24T00:16:05Z",
+  "meta": {
+   "authors": [
+    "Thinking Machines Lab"
+   ],
+   "description": "How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.",
+   "image": "https://thinkingmachines.ai/blog/taming-reward-seeking/images/cover-social.png",
+   "published": "2026-12-23T00:00:00+00:00"
+  },
+  "published": "2026-12-23T00:00:00Z",
+  "snapshot": {
+   "summary": "",
+   "title": "Taming Reward Seeking in Inkling 2 Small and Mini"
+  }
+ },
  "https://thinkingmachines.ai/blog/the-future-worth-building-is-human/": {
   "date_source": "page",
   "first_seen": "2026-12-10T16:43:32Z",
